@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 320" width="100%" preserveAspectRatio="xMidYMin meet" style="display:block;" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif">
+  <rect x="0" y="0" width="680" height="320" fill="#F3FBF8"/>
+  <rect x="0" y="0" width="680" height="18" fill="#8B5CF6"><animate attributeName="width" values="0;680" dur="0.7s" begin="0s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.25 1 0.5 1"/></rect>
+  <rect x="0" y="302" width="680" height="18" fill="#12332A"/>
+  <rect x="0" y="60" width="680" height="8" fill="#DFF2EA" transform="rotate(-2 340 64)"/>
+  <line x1="340" y1="40" x2="340" y2="280" stroke="#CDE9DE" stroke-width="1"/>
+  <text x="40" y="52" font-size="12" fill="#5C8577">01 — 03<animate attributeName="opacity" values="0;1" dur="0.6s" begin="0s" fill="freeze"/></text>
+  <text x="364" y="52" font-size="12" fill="#5C8577">04 — 06<animate attributeName="opacity" values="0;1" dur="0.6s" begin="0s" fill="freeze"/></text>
+  <text x="40" y="108" font-size="14" fill="#12332A" font-family="Georgia, Songti SC, SimSun, serif">给桌面做一次轻整理<animateTransform attributeName="transform" type="translate" values="0 12;0 0" dur="0.55s" begin="0.18s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.25 1 0.5 1"/></text>
+  <text x="40" y="174" font-size="14" fill="#12332A" font-family="Georgia, Songti SC, SimSun, serif">先清空，再按用途分类<animateTransform attributeName="transform" type="translate" values="0 12;0 0" dur="0.55s" begin="0.26s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.25 1 0.5 1"/></text>
+  <text x="40" y="240" font-size="14" fill="#12332A" font-family="Georgia, Songti SC, SimSun, serif">常用物品留在手边<animateTransform attributeName="transform" type="translate" values="0 12;0 0" dur="0.55s" begin="0.34s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.25 1 0.5 1"/></text>
+  <text x="364" y="108" font-size="14" fill="#12332A" font-family="Georgia, Songti SC, SimSun, serif">不常用的，收进抽屉<animateTransform attributeName="transform" type="translate" values="0 12;0 0" dur="0.55s" begin="0.42s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.25 1 0.5 1"/></text>
+  <text x="364" y="174" font-size="14" fill="#8B5CF6" font-family="Georgia, Songti SC, SimSun, serif" font-weight="600">不用一次收拾到完美<animateTransform attributeName="transform" type="translate" values="0 12;0 0" dur="0.55s" begin="0.50s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.25 1 0.5 1"/></text>
+  <text x="364" y="240" font-size="14" fill="#12332A" font-family="Georgia, Songti SC, SimSun, serif">让空间慢慢回到顺手<animateTransform attributeName="transform" type="translate" values="0 12;0 0" dur="0.55s" begin="0.58s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.25 1 0.5 1"/></text>
+</svg>

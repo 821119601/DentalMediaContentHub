@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 480" width="100%" preserveAspectRatio="xMidYMin meet" style="display:block;" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif">
+  <rect x="0" y="0" width="680" height="480" fill="#FBFAF9"/>
+  <rect x="0" y="0" width="6" height="480" fill="#B4462F"><animateTransform attributeName="transform" type="translate" values="0 20;0 0" dur="0.7s" begin="0s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.25 1 0.5 1"/></rect>
+  <text x="48" y="98" font-size="82" fill="#E7E5E4" font-family="Georgia, Songti SC, SimSun, serif">10<animate attributeName="opacity" values="0;1" dur="0.55s" begin="0s" fill="freeze"/></text>
+  <line x1="264" y1="64" x2="264" y2="404" stroke="#E7E5E4" stroke-width="1"/>
+
+
+
+
+  <rect x="48" y="330" width="16" height="3" fill="#B4462F"/>
+
+  <text x="320" y="154" font-size="38" fill="#292524" font-family="Georgia, Songti SC, SimSun, serif">十分钟整理术<animate attributeName="opacity" values="0;1" dur="0.55s" begin="0.08s" fill="freeze"/></text>
+  <rect x="320" y="166" width="194" height="3" fill="#B4462F"><animate attributeName="width" values="0;194" dur="0.7s" begin="0.2s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.25 1 0.5 1"/></rect>
+  <text x="320" y="200" font-size="17" fill="#292524">给桌面做一次轻整理<animate attributeName="opacity" values="0;1" dur="0.55s" begin="0.30s" fill="freeze"/></text>
+  <text x="320" y="234" font-size="17" fill="#292524">先清空，再按用途分类<animate attributeName="opacity" values="0;1" dur="0.55s" begin="0.37s" fill="freeze"/></text>
+  <text x="320" y="268" font-size="17" fill="#292524">常用物品留在手边<animate attributeName="opacity" values="0;1" dur="0.55s" begin="0.44s" fill="freeze"/></text>
+  <text x="320" y="302" font-size="17" fill="#292524">不常用的，收进抽屉<animate attributeName="opacity" values="0;1" dur="0.55s" begin="0.51s" fill="freeze"/></text>
+  <text x="320" y="336" font-size="17" fill="#B4462F" font-weight="600">不用一次收拾到完美<animate attributeName="opacity" values="0;1" dur="0.55s" begin="0.58s" fill="freeze"/></text>
+  <text x="320" y="370" font-size="17" fill="#292524">让空间慢慢回到顺手<animate attributeName="opacity" values="0;1" dur="0.55s" begin="0.65s" fill="freeze"/></text>
+  <rect x="320" y="420" width="120" height="3" fill="#E7E5E4"/>
+  <rect x="460" y="420" width="120" height="3" fill="#B4462F"/>
+  <rect x="600" y="420" width="120" height="3" fill="#E7E5E4"/>
+
+
+</svg>

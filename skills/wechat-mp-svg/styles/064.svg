@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 460" width="100%" preserveAspectRatio="xMidYMin meet" style="display:block;" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif">
+  <rect x="0" y="0" width="680" height="460" fill="#191D26"/>
+  <rect x="0" y="0" width="316" height="460" fill="#12101A"><animate attributeName="width" values="0;316" dur="0.7s" begin="0s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.25 1 0.5 1"/></rect>
+  <rect x="316" y="0" width="364" height="460" fill="#F2F2F5"/>
+  <rect x="316" y="0" width="3" height="460" fill="#0E9F6E"><animate attributeName="height" values="0;460" dur="0.7s" begin="0s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.25 1 0.5 1"/></rect>
+  <text x="36" y="76" font-size="30" fill="#F2F2F5">A<animate attributeName="opacity" values="0;1" dur="0.6s" begin="0s" fill="freeze"/></text>
+  <text x="344" y="76" font-size="30" fill="#12101A">B<animate attributeName="opacity" values="0;1" dur="0.6s" begin="0.1s" fill="freeze"/></text>
+  <text x="36" y="148" font-size="15" fill="#F2F2F5">给桌面做一次轻整理<animate attributeName="opacity" values="0;1" dur="0.55s" begin="0.20s" fill="freeze"/></text>
+  <text x="36" y="236" font-size="15" fill="#F2F2F5">先清空，再按用途分类<animate attributeName="opacity" values="0;1" dur="0.55s" begin="0.28s" fill="freeze"/></text>
+  <text x="36" y="324" font-size="15" fill="#F2F2F5">常用物品留在手边<animate attributeName="opacity" values="0;1" dur="0.55s" begin="0.36s" fill="freeze"/></text>
+  <text x="344" y="148" font-size="15" fill="#12101A">不常用的，收进抽屉<animate attributeName="opacity" values="0;1" dur="0.55s" begin="0.44s" fill="freeze"/></text>
+  <text x="344" y="236" font-size="15" fill="#0E9F6E" font-weight="600">不用一次收拾到完美<animate attributeName="opacity" values="0;1" dur="0.55s" begin="0.52s" fill="freeze"/></text>
+  <text x="344" y="324" font-size="15" fill="#12101A">让空间慢慢回到顺手<animate attributeName="opacity" values="0;1" dur="0.55s" begin="0.60s" fill="freeze"/></text>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 680" width="100%" preserveAspectRatio="xMidYMin meet" style="display:block;" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif">
+  <rect x="0" y="0" width="680" height="680" fill="#FBFAF9"/>
+  <circle cx="340" cy="340" r="260" fill="none" stroke="#E7E5E4" stroke-width="1"><animate attributeName="opacity" values="0;1" dur="0.6s" begin="0s" fill="freeze"/></circle>
+  <circle cx="340" cy="340" r="4" fill="#FF6B35"/>
+  <line x1="40" y1="120" x2="150" y2="120" stroke="#FF6B35" stroke-width="2"><animate attributeName="width" values="0;110" dur="0.7s" begin="0s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.25 1 0.5 1"/></line>
+  <line x1="530" y1="560" x2="640" y2="560" stroke="#FF6B35" stroke-width="2"/>
+  <text x="340" y="218" font-size="18" fill="#292524" text-anchor="middle" font-family="Georgia, Songti SC, SimSun, serif">给桌面做一次轻整理<animate attributeName="opacity" values="0;1" dur="0.55s" begin="0.16s" fill="freeze"/></text>
+  <text x="340" y="280" font-size="18" fill="#292524" text-anchor="middle" font-family="Georgia, Songti SC, SimSun, serif">先清空，再按用途分类<animate attributeName="opacity" values="0;1" dur="0.55s" begin="0.25s" fill="freeze"/></text>
+  <text x="340" y="342" font-size="18" fill="#292524" text-anchor="middle" font-family="Georgia, Songti SC, SimSun, serif">常用物品留在手边<animate attributeName="opacity" values="0;1" dur="0.55s" begin="0.34s" fill="freeze"/></text>
+  <text x="340" y="404" font-size="18" fill="#292524" text-anchor="middle" font-family="Georgia, Songti SC, SimSun, serif">不常用的，收进抽屉<animate attributeName="opacity" values="0;1" dur="0.55s" begin="0.43s" fill="freeze"/></text>
+  <text x="340" y="466" font-size="25" fill="#FF6B35" text-anchor="middle" font-family="Georgia, Songti SC, SimSun, serif" font-weight="600">不用一次收拾到完美<animate attributeName="opacity" values="0;1" dur="0.55s" begin="0.52s" fill="freeze"/></text>
+  <text x="340" y="528" font-size="18" fill="#292524" text-anchor="middle" font-family="Georgia, Songti SC, SimSun, serif">让空间慢慢回到顺手<animate attributeName="opacity" values="0;1" dur="0.55s" begin="0.61s" fill="freeze"/></text>
+</svg>

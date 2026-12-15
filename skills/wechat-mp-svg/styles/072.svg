@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 560" width="100%" preserveAspectRatio="xMidYMin meet" style="display:block;" font-family="Consolas,Menlo,'Courier New',monospace">
+  <rect x="0" y="0" width="680" height="560" fill="#F8FAF9"/>
+  <rect x="0" y="0" width="12" height="560" fill="#B4472F"><animate attributeName="height" values="0;560" dur="0.7s" begin="0s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.25 1 0.5 1"/></rect>
+  <line x1="40" y1="72" x2="640" y2="72" stroke="#D7E3DC" stroke-width="1"/>
+  <text x="48" y="116" font-size="14" fill="#1B2B24">给桌面做一次轻整理<animateTransform attributeName="transform" type="translate" values="0 14;0 0" dur="0.55s" begin="0.14s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.25 1 0.5 1"/></text>
+  <text x="65" y="192" font-size="18" fill="#1B2B24">先清空，再按用途分类<animateTransform attributeName="transform" type="translate" values="0 14;0 0" dur="0.55s" begin="0.23s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.25 1 0.5 1"/></text>
+  <text x="82" y="268" font-size="22" fill="#1B2B24">常用物品留在手边<animateTransform attributeName="transform" type="translate" values="0 14;0 0" dur="0.55s" begin="0.32s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.25 1 0.5 1"/></text>
+  <text x="99" y="344" font-size="26" fill="#1B2B24">不常用的，收进抽屉<animateTransform attributeName="transform" type="translate" values="0 14;0 0" dur="0.55s" begin="0.41s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.25 1 0.5 1"/></text>
+  <text x="116" y="420" font-size="30" fill="#B4472F" font-weight="600">不用一次收拾到完美<animateTransform attributeName="transform" type="translate" values="0 14;0 0" dur="0.55s" begin="0.50s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.25 1 0.5 1"/></text>
+  <text x="133" y="496" font-size="34" fill="#1B2B24">让空间慢慢回到顺手<animateTransform attributeName="transform" type="translate" values="0 14;0 0" dur="0.55s" begin="0.59s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.25 1 0.5 1"/></text>
+  <rect x="48" y="520" width="198" height="3" fill="#B4472F"><animate attributeName="width" values="0;198" dur="0.7s" begin="0.3s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.25 1 0.5 1"/></rect>
+</svg>

@@ -1,0 +1,339 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>牙科经营者内参 · 内容中台</title><link rel="stylesheet" href="/static/styles.css?v=3.3.0">
+</head>
+<body>
+  <!-- SVG 图标库（1.6px 等线，currentColor） -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <symbol id="i-tooth" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.2c-2 0-2.7.9-4.4.9C5.2 4.1 4 6 4 8.2c0 3.6 1.4 5.4 1.9 7.5.4 1.6.5 4.6 2 4.6 1.8 0 1-4.1 4.1-4.1 3.1 0 2.3 4.1 4.1 4.1 1.5 0 1.6-3 2-4.6.5-2.1 1.9-3.9 1.9-7.5 0-2.2-1.2-4.1-3.6-4.1-1.7 0-2.5-.9-4.5-.9z"/></symbol>
+      <symbol id="i-grid" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.5"/></symbol>
+      <symbol id="i-compass" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M15.5 8.5l-1.9 5.1-5.1 1.9 1.9-5.1z"/></symbol>
+      <symbol id="i-bulb" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 18h5M10.5 21h3M12 3a6 6 0 0 1 3.7 10.7c-.6.5-.7 1.3-.7 2.3h-6c0-1-.1-1.8-.7-2.3A6 6 0 0 1 12 3z"/></symbol>
+      <symbol id="i-doc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9.5 13h5M9.5 17h5"/></symbol>
+      <symbol id="i-box" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.7l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.7l7 4a2 2 0 0 0 2 0l7-4a2 2 0 0 0 1-1.7z"/><path d="M3.3 7L12 12l8.7-5M12 22V12"/></symbol>
+      <symbol id="i-book" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V4.5A2.5 2.5 0 0 0 17.5 2h-11A2.5 2.5 0 0 0 4 4.5z"/><path d="M20 17v5H6.5A2.5 2.5 0 0 1 4 19.5"/></symbol>
+      <symbol id="i-chart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 3.5v17h17"/><path d="M8.5 16.5v-5M13 16.5v-9M17.5 16.5v-3"/></symbol>
+      <symbol id="i-zap" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2.5L4.5 13.5H11l-1 8 8.5-11H12z"/></symbol>
+      <symbol id="i-stack" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l9 4.5-9 4.5-9-4.5z"/><path d="M3 12l9 4.5 9-4.5M3 16.5L12 21l9-4.5"/></symbol>
+      <symbol id="i-clinic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="17" rx="1.5"/><path d="M12 8v4M10 10h4M9.5 21v-3.5h5V21M8 4V2.8M16 4V2.8"/></symbol>
+      <symbol id="i-sliders" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 21v-7M5 10V3M12 21v-9M12 8V3M19 21v-5M19 12V3M2.5 14h5M9.5 8h5M16.5 16h5"/></symbol>
+      <symbol id="i-layers" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l9 4.5-9 4.5-9-4.5z"/><path d="M3 12.5l9 4.5 9-4.5M3 17l9 4.5 9-4.5"/></symbol>
+      <symbol id="i-clipboard" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="8.5" y="2.5" width="7" height="3.5" rx="1"/><path d="M15.5 4.5H18a1.5 1.5 0 0 1 1.5 1.5v14A1.5 1.5 0 0 1 18 21.5H6A1.5 1.5 0 0 1 4.5 20V6A1.5 1.5 0 0 1 6 4.5h2.5"/></symbol>
+      <symbol id="i-qr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.5" width="7" height="7" rx="1"/><rect x="13.5" y="3.5" width="7" height="7" rx="1"/><rect x="3.5" y="13.5" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3zM20.5 14v.01M14 20.5v.01M20.5 20.5v.01M17.5 17.5v.01"/></symbol>
+      <symbol id="i-flame" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21.5c4 0 6.5-2.7 6.5-6.2 0-4.3-4-6.3-4.6-9.8-1.4.8-2.4 2-2.9 3.6C10 7.5 9.4 5.6 9.6 3.5 7.3 5.4 5.5 8.4 5.5 12c0 4.6 2.8 9.5 6.5 9.5z"/></symbol>
+    </defs>
+  </svg>
+
+  <aside class="sidebar">
+    <div class="brand"><div class="brand-mark"><svg aria-hidden="true"><use href="#i-tooth"/></svg></div><div><strong>牙科经营者内参</strong><small id="appVersion">AI 内容中台 · V3.2.1</small></div></div>
+    <div class="ws-switch" role="tablist" aria-label="工作区切换">
+      <button type="button" class="ws-btn active" data-ws="tob" onclick="switchWorkspace('tob')">To B 内参<small>行业编辑部</small></button>
+      <button type="button" class="ws-btn" data-ws="toc" onclick="switchWorkspace('toc')">To C 工坊<small>门诊内容</small></button>
+    </div>
+    <nav id="nav-tob" class="nav-group active">
+      <div class="nav-label">编辑部 · 每日两篇</div>
+      <button class="nav active" data-page="overview" onclick="navigate('overview')"><svg class="svg-ico" aria-hidden="true"><use href="#i-grid"/></svg><span>内容总览</span></button>
+      <button class="nav" data-page="research" onclick="navigate('research')"><svg class="svg-ico" aria-hidden="true"><use href="#i-compass"/></svg><span>对标研究</span></button>
+      <button class="nav" data-page="viral" onclick="navigate('viral')"><svg class="svg-ico" aria-hidden="true"><use href="#i-flame"/></svg><span>爆款雷达</span></button>
+      <button class="nav" data-page="topics" onclick="navigate('topics')"><svg class="svg-ico" aria-hidden="true"><use href="#i-bulb"/></svg><span>选题管理</span></button>
+      <button class="nav" data-page="articles" onclick="navigate('articles')"><svg class="svg-ico" aria-hidden="true"><use href="#i-doc"/></svg><span>文章审核</span></button>
+      <button class="nav" data-page="equipment" onclick="navigate('equipment')"><svg class="svg-ico" aria-hidden="true"><use href="#i-box"/></svg><span>二手设备合集</span></button>
+      <button class="nav" data-page="editorial-brain" onclick="navigate('editorial-brain')"><svg class="svg-ico" aria-hidden="true"><use href="#i-book"/></svg><span>偏好与知识库</span></button>
+      <button class="nav" data-page="report" onclick="navigate('report')"><svg class="svg-ico" aria-hidden="true"><use href="#i-chart"/></svg><span>运营报告</span></button>
+    </nav>
+    <nav id="nav-toc" class="nav-group">
+      <div class="nav-label">门诊工坊</div>
+      <button class="nav" data-page="clinic-studio" onclick="navigate('clinic-studio')"><svg class="svg-ico" aria-hidden="true"><use href="#i-zap"/></svg><span>场景快写</span></button>
+      <button class="nav" data-page="clinic-drafts" onclick="navigate('clinic-drafts')"><svg class="svg-ico" aria-hidden="true"><use href="#i-stack"/></svg><span>门诊文案库</span></button>
+      <button class="nav" data-page="clinic-profile" onclick="navigate('clinic-profile')"><svg class="svg-ico" aria-hidden="true"><use href="#i-clinic"/></svg><span>门诊档案</span></button>
+    </nav>
+    <div class="nav-admin">
+      <div class="nav-label" style="padding-top:0">系统</div>
+      <button class="nav" data-page="config" onclick="navigate('config')"><svg class="svg-ico" aria-hidden="true"><use href="#i-sliders"/></svg><span>系统配置</span></button>
+      <button class="nav" data-page="skills" onclick="navigate('skills')"><svg class="svg-ico" aria-hidden="true"><use href="#i-layers"/></svg><span>Skills 管理</span></button>
+    </div>
+    <div class="sidebar-bottom"><span><span class="status-dot"></span><span id="aiStatus">正在连接…</span></span><small id="wechatSidebarHint">公众号发布：一键复制排版 / 配图</small></div>
+  </aside>
+
+  <main class="main">
+    <header class="topbar">
+      <div><div class="eyebrow" id="pageEyebrow">TO B · 牙科行业媒体工作台</div><h1 id="pageTitle">内容总览</h1></div>
+      <div class="top-actions"><span class="today" id="today"></span><button id="dailyRunBtn" class="button button-primary" onclick="withProgress(this,()=>runDaily())">今日自动生成两篇</button></div>
+    </header>
+
+    <!-- To B Pages -->
+    <section id="page-overview" class="page active">
+      <div id="needsRevisionBanner" class="rev-alert" style="display:none"></div>
+      <div class="masthead">
+        <div class="masthead-grid">
+          <div>
+            <div class="eyebrow">TO B · 内容编辑部</div>
+            <h2>把行业经验，沉淀为值得信赖的内容。</h2>
+            <p>面向口腔医生与诊所老板 · 每天两篇 · 证据核查、定向返修与一键配图</p>
+          </div>
+          <div class="mast-date">
+            <span class="num" id="mastDateNum">--.--</span>
+            <span id="mastDateMeta"></span>
+          </div>
+        </div>
+      </div>
+      <div class="stats" id="stats"></div>
+      <div class="section-head"><div><h2>最近文章</h2><p>生成后先核查来源与事实，再进行人工审核或一键配图</p></div><button class="text-button" onclick="navigate('articles')">查看全部 →</button></div>
+      <div id="recentArticles" class="article-list"></div>
+      <div class="section-head topics-heading"><div><h2>待选题</h2><p>围绕经营管理、行业趋势、患者运营、质量管理与资源供应链</p></div><button class="text-button" onclick="navigate('topics')">管理选题 →</button></div>
+      <div id="homeTopics" class="topic-grid"></div>
+    </section>
+
+    <section id="page-research" class="page">
+      <div class="toolbar"><div><h2>牙科媒体对标研究</h2><p>先检索“好的牙”“医涯”等牙科行业媒体与公开公众号，再形成研究卡片和待审核初稿。Mock 结果只用于演示。</p></div><div class="toolbar-actions"><button class="button" onclick="withProgress(this,()=>runResearch('mock'))">运行 Mock 演示</button><button class="button button-primary" onclick="withProgress(this,()=>runResearch('tavily'))">联网研究并自动起稿</button></div></div>
+      <div id="researchStatus" class="notice"></div>
+      <div id="researchSources" class="source-chips"></div>
+      <div class="notice">手动研究每次最多生成两篇；不占每日自动任务名额。按研究卡片单篇起稿也不受每日上限限制。</div>
+      <div id="researchCards" class="research-list"></div>
+      <div class="section-head"><div><h2>来源名单</h2><p>首期限定牙科行业媒体和公开公众号；可启停或补充媒体。</p></div><button class="button" onclick="addResearchPublisher()">＋ 添加来源</button></div>
+    </section>
+
+    <!-- 爆款雷达（对标采集库） -->
+    <section id="page-viral" class="page">
+      <div class="toolbar">
+        <div>
+          <h2>爆款雷达 · 对标采集库</h2>
+          <p>持续采集已启用对标来源的近期高传播文章，AI 拆解钩子模式与结构骨架；可一键转入选题池，或用「仿写骨架」借结构写自己的内容。</p>
+        </div>
+        <div class="toolbar-actions">
+          <input id="viralSearch" class="field-input" style="width:180px" placeholder="按关键词检索爆款库…" oninput="renderViralCards()">
+          <button class="button button-primary" onclick="withProgress(this,syncViralNow)">采集对标爆款</button>
+        </div>
+      </div>
+      <div class="notice">采集模式跟随系统配置的 Tavily 检索：未配置时为 Mock 演示数据；AI 分析使用当前生效的写作模型（Mock 模式下为启发式分析）。</div>
+      <div id="viralSkeletonBox"></div>
+      <div id="viralList" class="research-list"></div>
+    </section>
+
+    <section id="page-topics" class="page">
+      <div class="toolbar"><div><h2>选题池</h2><p>记录角度和目标读者，选择对应 To B Skill 后生成文章初稿。热点选题来自自部署热榜旁路（见部署文档）。</p></div><div class="toolbar-actions"><button class="button" onclick="withProgress(this,syncHotTopics)">拉取热榜选题</button><button class="button button-primary" onclick="openTopicModal()">＋ 新建选题</button></div></div>
+      <div id="topicList" class="topic-grid"></div>
+    </section>
+
+    <section id="page-articles" class="page">
+      <div class="toolbar"><div><h2>文章工作台</h2><p>修改、定向 AI 返修、历史版本回滚、合规与去 AI 味精修、手机排版预览与商业配图。</p></div><select id="articleFilter" onchange="loadArticles()"><option value="">全部状态</option><option>待审核</option><option>需修改</option><option>已批准</option></select></div>
+      <div id="articleList" class="article-list"></div>
+    </section>
+
+    <section id="page-equipment" class="page">
+      <div class="toolbar">
+        <div>
+          <h2>二手设备合集 · 微信直粘快速排版</h2>
+          <p>微信复制产品实拍图后切回本页直接按 <strong>Ctrl+V</strong> 建卡，支持一键模糊报价、按高价值品类自动排序，连图带样式直粘公众号编辑器。</p>
+        </div>
+        <div class="toolbar-actions">
+          <select id="eqCatalogSelect" onchange="loadSelectedEquipmentCatalog(this.value)"><option value="">当前草稿（未保存期数）</option></select>
+          <button class="button" onclick="newEquipmentCatalog()">＋ 新建一期</button>
+          <button class="button" onclick="cloneEquipmentCatalog()">复制为模板</button>
+          <button class="button button-primary" onclick="withProgress(this,()=>saveEquipmentCatalog())">保存本期</button>
+          <button class="button" onclick="deleteEquipmentCatalog()">删除</button>
+        </div>
+      </div>
+
+      <datalist id="eqProductPresets">
+        <option value="CBCT"></option>
+        <option value="牙片宝"></option>
+        <option value="拍片机"></option>
+        <option value="数字化口扫"></option>
+        <option value="种植机"></option>
+        <option value="牙科治疗台"></option>
+        <option value="灭菌锅"></option>
+        <option value="工具盒"></option>
+        <option value="美学尾货"></option>
+      </datalist>
+
+      <div class="eq-studio-grid">
+        <div class="eq-editor-col">
+          <div id="eqPasteZone" class="eq-paste-zone" tabindex="0" onclick="setEqPasteTarget(null)">
+            <div class="eq-paste-ico"><svg class="svg-ico lg" aria-hidden="true"><use href="#i-clipboard"/></svg></div>
+            <div class="eq-paste-text">
+              <strong id="eqPasteModeTitle">微信复制图片后，直接在本页按 Ctrl+V 粘贴建卡</strong>
+              <small id="eqPasteModeDesc">默认模式：每粘贴 1 张图自动压缩并新建 1 张设备卡（支持连续粘贴）；点击某张卡片配图框或企微二维码框后再按 Ctrl+V 即为替换模式。</small>
+            </div>
+            <button type="button" id="eqCancelReplaceBtn" class="small-button" style="display:none" onclick="event.stopPropagation();setEqPasteTarget(null)">切回新建模式</button>
+          </div>
+
+          <div class="eq-meta-card">
+            <div class="field" style="margin-top:0"><label>本期合集标题（留空时点击「一键整理排序」自动生成）</label><input id="eqTitle" oninput="onEqMetaChange()" placeholder="例如：【二手设备合集 · 12月12日】CBCT、数字化口扫等 6 台现货实拍"></div>
+            <div class="field"><label>顶部信任条文案</label><input id="eqTrustBar" oninput="onEqMetaChange()" value="一手源头实拍 | 支持工程师远程验机 | 全国物流与移机对接"></div>
+            <div class="field"><label>本期导览（留空可自动生成，开启 AI 时自动润色）</label><textarea id="eqIntro" oninput="onEqMetaChange()" style="min-height:64px" placeholder="简述本期现货亮点与看机方式…"></textarea></div>
+            <div class="eq-options-row">
+              <label class="eq-check"><input type="checkbox" id="eqShowSummary" checked onchange="onEqMetaChange()"> 显示「本期现货速览表」</label>
+              <label class="eq-check"><input type="checkbox" id="eqGroupByCat" checked onchange="onEqMetaChange()"> 按高价值品类分组展示</label>
+              <div class="toolbar-actions" style="margin-left:auto">
+                <button type="button" class="button" onclick="addEmptyEquipmentCard()">＋ 手动加空白卡</button>
+                <button type="button" class="button button-primary" onclick="withProgress(this,()=>polishEquipmentCatalog())">一键整理排序</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="section-head" style="margin-top:18px">
+            <div><h2>设备卡片列表 <span id="eqCountBadge" class="badge green">0 台</span></h2><p>点击任意卡片左侧配图框即可选中并 Ctrl+V 替换图片；价格支持输入数字后点「一键模糊化」。</p></div>
+          </div>
+          <div id="eqItemsList" class="eq-items-list"></div>
+
+          <div class="eq-meta-card" style="margin-top:16px">
+            <div class="section-head" style="margin-top:0"><div><h2>底部统一转化名片与企微二维码</h2><p>自动附带「发编号看验机视频 / 全国报修移机 / 高价收倒闭诊所·免费估残值·原店代清」</p></div></div>
+            <div class="field" style="margin-top:8px"><label>企微联系方式与转化补充文案</label><textarea id="eqContactText" oninput="onEqMetaChange()" style="min-height:58px">添加企微发编号（如 YY-01）看高清验机视频 ｜ 全国设备报修移机 ｜ 高价收倒闭/升级诊所设备·免费估残值·原店代清</textarea></div>
+            <div class="eq-qr-row">
+              <div id="eqQrBox" class="eq-qr-box" onclick="setEqPasteTarget('qr')">
+                <svg class="svg-ico xl" aria-hidden="true"><use href="#i-qr"/></svg>
+              </div>
+              <div style="display:grid;gap:8px;align-content:center">
+                <small style="color:var(--muted)">从微信右键复制您的企微名片二维码后，先点击左侧方框，再按 <strong>Ctrl+V</strong> 即可替换。</small>
+                <div><button type="button" class="small-button" onclick="clearEqQrImage()">清除二维码</button></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="eq-preview-col">
+          <div class="eq-preview-sticky">
+            <div class="preview-toolbar">
+              <strong style="font-size:13px">公众号手机端实时预览</strong>
+              <div class="theme-pills" id="eqThemePills">
+                <button type="button" class="theme-pill active" data-eq-theme="dental_teal" onclick="switchEqTheme('dental_teal')">商业青绿</button>
+                <button type="button" class="theme-pill" data-eq-theme="biz_obsidian" onclick="switchEqTheme('biz_obsidian')">36氪黑金</button>
+                <button type="button" class="theme-pill" data-eq-theme="editorial_minimal" onclick="switchEqTheme('editorial_minimal')">杂志极简</button>
+              </div>
+            </div>
+            <div class="phone-frame">
+              <div class="phone-bar"><span>二手设备合集 · 375px</span><span>内联 CSS · 带图直粘公众号</span></div>
+              <div id="eqPreviewScreen" class="phone-screen"><div class="empty">粘贴第一张微信图片后，这里将实时呈现公众号排版效果。</div></div>
+            </div>
+            <div class="preview-actions">
+              <button class="button button-primary" onclick="withProgress(this,()=>copyEquipmentWeChatHtml())">一键复制公众号排版（含图）</button>
+              <button class="button" onclick="withProgress(this,()=>exportEquipmentHtml())">导出独立 HTML</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="page-editorial-brain" class="page">
+      <div class="toolbar">
+        <div><h2>主编偏好档案与口腔知识库</h2><p>固化你的编辑视角、个人黑名单与口腔行业专业口径；每次 To B 写稿与返修自动注入，让模型越用越懂你。</p></div>
+        <span id="modelRoutingBadge" class="badge green">双模型路由</span>
+      </div>
+      <form id="editorialProfileForm" class="profile-card">
+        <div class="field"><label>主编/专栏名称</label><input name="editor_name" required></div>
+        <div class="split">
+          <div class="field"><label>核心关注视角（模型分析的默认切入点）</label><textarea name="focus_lens"></textarea></div>
+          <div class="field"><label>偏好的行文节奏与开头风格</label><textarea name="preferred_tone"></textarea></div>
+        </div>
+        <div class="split">
+          <div class="field"><label>个人禁用黑话清单</label><textarea name="banned_phrases"></textarea></div>
+          <div class="field"><label>数据与医学口径红线</label><textarea name="evidence_standard"></textarea></div>
+        </div>
+        <div class="field"><label>历次改稿沉淀习惯（可在文章审核页点击「提炼改稿偏好」自动追加，也可手动编辑）</label><textarea name="learned_rules" placeholder="例如：1. 删除背景铺垫，首段直接亮判断；2. 涉及设备采购必须算清耗材与维保账"></textarea></div>
+        <div class="modal-actions" style="margin-bottom:0"><button type="submit" class="button button-primary">保存主编偏好档案</button></div>
+      </form>
+      <div class="section-head" style="margin-top:28px">
+        <div><h2>口腔行业私有知识库 / 口径库</h2><p>写稿与返修时自动按关键词匹配最相关的 2–3 条口径喂给模型，避免政策与行业术语出错。</p></div>
+        <button class="button button-primary" onclick="openNewKnowledgeModal()">＋ 新增行业口径</button>
+      </div>
+      <div id="knowledgeList" class="skill-grid"></div>
+    </section>
+
+    <section id="page-report" class="page">
+      <div class="toolbar"><div><h2>运营报告</h2><p>汇总 To B 深度内容、To C 门诊文案与核查进度。</p></div><button class="button" onclick="loadReport()">刷新报告</button></div>
+      <div id="reportContent"></div>
+      <div class="section-head"><div><h2>定时任务记录</h2><p>Windows 本机按配置时区运行，可手动触发。</p></div></div>
+      <div id="jobs" class="job-list"></div>
+    </section>
+
+    <!-- To C Clinic Studio Pages -->
+    <section id="page-clinic-studio" class="page">
+      <div class="clinic-banner" id="clinicProfileBanner"></div>
+      <div class="toc-layout">
+        <div class="toc-left">
+          <div class="section-head" style="margin-top:0"><div><h2>1. 选择患者沟通场景</h2><p>面向患者与潜患，10 秒直出可复制成品，自动过口腔医疗广告违禁词扫描</p></div></div>
+          <div id="tocSceneGrid" class="scene-grid"></div>
+          <div class="toc-form-card">
+            <div class="field">
+              <label>2. 选择发声身份（口吻自动切换）</label>
+              <div id="speakerRolePills" class="theme-pills"></div>
+            </div>
+            <div class="field">
+              <label id="tocInputLabel">3. 输入核心场景 / 患者疑问 / 差评原文</label>
+              <textarea id="tocUserInput" placeholder="例如：患者总问洗牙会不会让牙缝变大；或直接粘贴一条美团/大众点评差评原文…"></textarea>
+            </div>
+            <div class="field">
+              <label>补充背景或具体要求（可选：如活动时间、真实情况澄清、目标平台等）</label>
+              <input id="tocExtraContext" placeholder="例如：当天因为急诊插队多等了20分钟，希望态度诚恳但不卑不亢；或：输出小红书图文格式">
+            </div>
+            <div class="modal-actions" style="margin-bottom:0">
+              <button class="button button-primary" onclick="withProgress(this,()=>generateClinicDraft())">一键生成成品文案</button>
+              <button class="button" onclick="fillClinicSample()">填入示例素材</button>
+            </div>
+          </div>
+        </div>
+        <div class="toc-right">
+          <div class="toc-result-card" id="tocResultCard">
+            <div class="empty">选择左侧场景并输入一句话素材，即可在这里生成可直接复制发布的成品文案，并自动完成口腔医疗合规硬扫描。</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="page-clinic-drafts" class="page">
+      <div class="toolbar">
+        <div><h2>门诊文案库（To C）</h2><p>沉淀朋友圈种草、特色展示、患教、口播脚本与差评公关话术；满意的定稿可一键设为 Skill 标杆范文。</p></div>
+        <div class="toolbar-actions">
+          <select id="clinicDraftSceneFilter" onchange="loadClinicDrafts()"><option value="">全部场景</option></select>
+          <select id="clinicDraftRoleFilter" onchange="loadClinicDrafts()"><option value="">全部身份</option><option>医生本人</option><option>店长·客服</option><option>门诊官号</option></select>
+        </div>
+      </div>
+      <div id="clinicDraftList" class="article-list"></div>
+    </section>
+
+    <section id="page-clinic-profile" class="page">
+      <div class="toolbar"><div><h2>门诊档案（Brand & Clinic Profile）</h2><p>填写一次你们门诊的真实特色、城市、主力医生与口吻，To C 工坊生成的每条文案都会自动融入，告别通用模板味。</p></div></div>
+      <form id="clinicProfileForm" class="profile-card">
+        <div class="split">
+          <div class="field"><label>门诊名称</label><input name="name" required placeholder="例如：某某口腔门诊部"></div>
+          <div class="field"><label>所在城市 / 商圈</label><input name="city" placeholder="例如：成都高新区 / 深圳南山"></div>
+        </div>
+        <div class="field"><label>主打项目</label><textarea name="specialties" placeholder="例如：数字化种植、隐形正畸、舒适儿牙、牙周维护与美学修复"></textarea></div>
+        <div class="field"><label>核心特色优势（将自动翻译为患者能感知的安心点）</label><textarea name="advantages" placeholder="例如：独立单间诊室、术前透明报价不临时加项、德国CBCT与口扫、严格一人一机一消毒、提供晚间门诊"></textarea></div>
+        <div class="field"><label>主力医生 / 团队人设</label><textarea name="doctor_personas" placeholder="例如：李院长（15年种植临床经验，说话温和实在，擅长把方案讲透）"></textarea></div>
+        <div class="field"><label>日常口吻与避讳要求</label><textarea name="tone_notes" placeholder="例如：温和真诚、像老朋友一样说人话，绝不贬低同行，不夸大疗效"></textarea></div>
+        <div class="modal-actions"><button type="submit" class="button button-primary">保存门诊档案</button></div>
+      </form>
+    </section>
+
+    <!-- Admin Skills Center -->
+    <section id="page-skills" class="page">
+      <div class="toolbar">
+        <div><h2>Skills 管理中心（管理员）</h2><p>统一管理 To B / To C / 后处理技能，支持在线修改指令、撤销还原、启停、绑定 Few-shot 标杆范文及导入标准 SKILL.md。</p></div>
+        <div class="toolbar-actions">
+          <select id="skillWorkspaceFilter" onchange="loadSkillsPage()"><option value="">全部工作区</option><option value="tob">To B 行业内参</option><option value="toc">To C 门诊工坊</option><option value="shared">全区通用动作</option></select>
+          <button class="button" onclick="openImportSkillModal()">导入 SKILL.md</button>
+          <button class="button button-primary" onclick="openNewSkillModal()">＋ 新建 Skill</button>
+        </div>
+      </div>
+      <div id="skillsGrid" class="skill-grid"></div>
+    </section>
+
+    <!-- Admin System Config -->
+    <section id="page-config" class="page">
+      <div class="toolbar">
+        <div><h2>系统配置（管理员）</h2><p>AI 多供应商（自动拉取模型）、生图接口、Tavily 联网检索与热榜旁路。保存后立即生效，无需重启；配置持久化在本地数据库，优先级高于 .env。</p></div>
+        <div class="toolbar-actions"><button class="button" onclick="loadConfigPage()">重新读取</button></div>
+      </div>
+      <div id="configRoot"></div>
+    </section>
+  </main>
+
+  <div id="modal" class="modal" onclick="if(event.target===this)closeModal()"><div class="modal-card"><div class="modal-head"><h2 id="modalTitle">详情</h2><button class="icon-button" onclick="closeModal()">×</button></div><div id="modalBody"></div></div></div>
+  <div id="toast" class="toast"></div>
+  <script src="/static/app.js?v=3.3.0"></script>
+</body></html>

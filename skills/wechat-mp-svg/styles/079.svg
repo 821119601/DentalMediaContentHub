@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 540" width="100%" preserveAspectRatio="xMidYMin meet" style="display:block;" font-family="Consolas,Menlo,'Courier New',monospace">
+  <rect x="0" y="0" width="680" height="540" fill="#FAF7F2"/>
+  <rect x="0" y="0" width="680" height="56" fill="#241D14"/>
+  <text x="40" y="37" font-size="15" fill="#FAF7F2">INDEX / DESK RESET<animate attributeName="opacity" values="0;1" dur="0.6s" begin="0s" fill="freeze"/></text>
+  <text x="640" y="37" font-size="12" fill="#FAF7F2" text-anchor="end"><animate attributeName="opacity" values="0;1" dur="0.6s" begin="0s" fill="freeze"/></text>
+  <line x1="40" y1="132" x2="640" y2="132" stroke="#E0D5C2" stroke-width="1"/><text x="40" y="116" font-size="12" fill="#7E6E5B">01<animate attributeName="opacity" values="0;1" dur="0.6s" begin="0.00s" fill="freeze"/></text>
+  <line x1="40" y1="200" x2="640" y2="200" stroke="#E0D5C2" stroke-width="1"/><text x="40" y="184" font-size="12" fill="#7E6E5B">02<animate attributeName="opacity" values="0;1" dur="0.6s" begin="0.05s" fill="freeze"/></text>
+  <line x1="40" y1="268" x2="640" y2="268" stroke="#E0D5C2" stroke-width="1"/><text x="40" y="252" font-size="12" fill="#7E6E5B">03<animate attributeName="opacity" values="0;1" dur="0.6s" begin="0.10s" fill="freeze"/></text>
+  <line x1="40" y1="336" x2="640" y2="336" stroke="#E0D5C2" stroke-width="1"/><text x="40" y="320" font-size="12" fill="#7E6E5B">04<animate attributeName="opacity" values="0;1" dur="0.6s" begin="0.15s" fill="freeze"/></text>
+  <line x1="40" y1="404" x2="640" y2="404" stroke="#E0D5C2" stroke-width="1"/><text x="40" y="388" font-size="12" fill="#7E6E5B">05<animate attributeName="opacity" values="0;1" dur="0.6s" begin="0.20s" fill="freeze"/></text>
+  <line x1="40" y1="472" x2="640" y2="472" stroke="#E0D5C2" stroke-width="1"/><text x="40" y="456" font-size="12" fill="#7E6E5B">06<animate attributeName="opacity" values="0;1" dur="0.6s" begin="0.25s" fill="freeze"/></text>
+  <text x="88" y="116" font-size="18" fill="#241D14" font-family="Consolas, Menlo, monospace">给桌面做一次轻整理<animateTransform attributeName="transform" type="translate" values="0 18;0 0" dur="0.55s" begin="0.18s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.25 1 0.5 1"/></text>
+  <text x="88" y="184" font-size="18" fill="#241D14" font-family="Consolas, Menlo, monospace">先清空，再按用途分类<animateTransform attributeName="transform" type="translate" values="0 18;0 0" dur="0.55s" begin="0.26s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.25 1 0.5 1"/></text>
+  <text x="88" y="252" font-size="18" fill="#241D14" font-family="Consolas, Menlo, monospace">常用物品留在手边<animateTransform attributeName="transform" type="translate" values="0 18;0 0" dur="0.55s" begin="0.34s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.25 1 0.5 1"/></text>
+  <text x="88" y="320" font-size="18" fill="#241D14" font-family="Consolas, Menlo, monospace">不常用的，收进抽屉<animateTransform attributeName="transform" type="translate" values="0 18;0 0" dur="0.55s" begin="0.42s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.25 1 0.5 1"/></text>
+  <text x="88" y="388" font-size="18" fill="#B4472F" font-family="Consolas, Menlo, monospace" font-weight="600">不用一次收拾到完美<animateTransform attributeName="transform" type="translate" values="0 18;0 0" dur="0.55s" begin="0.50s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.25 1 0.5 1"/></text>
+  <text x="88" y="456" font-size="18" fill="#241D14" font-family="Consolas, Menlo, monospace">让空间慢慢回到顺手<animateTransform attributeName="transform" type="translate" values="0 18;0 0" dur="0.55s" begin="0.58s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.25 1 0.5 1"/></text>
+</svg>

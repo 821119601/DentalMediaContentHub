@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 760" width="100%" preserveAspectRatio="xMidYMin meet" style="display:block;" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif">
+  <rect x="0" y="0" width="680" height="760" fill="#FDF7FA"/>
+  <rect x="0" y="0" width="680" height="6" fill="#FF6B35"><animate attributeName="width" values="0;680" dur="0.7s" begin="0s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.25 1 0.5 1"/></rect>
+  <text x="56" y="76" font-size="26" fill="#33152A">十分钟整理术<animate attributeName="opacity" values="0;1" dur="0.6s" begin="0s" fill="freeze"/></text>
+  <line x1="56" y1="88" x2="624" y2="88" stroke="#33152A" stroke-width="1"/>
+  <rect x="56" y="118" width="460" height="70" fill="#FDF7FA" stroke="#EBD7E2" stroke-width="1"><animate attributeName="width" values="0;460" dur="0.7s" begin="0.00s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.25 1 0.5 1"/></rect><rect x="56" y="118" width="4" height="70" fill="#E8A9C6"/>
+  <rect x="76" y="218" width="444" height="70" fill="#F4E7EF" stroke="#EBD7E2" stroke-width="1"><animate attributeName="width" values="0;444" dur="0.7s" begin="0.08s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.25 1 0.5 1"/></rect><rect x="76" y="218" width="4" height="70" fill="#E8A9C6"/>
+  <rect x="96" y="318" width="428" height="70" fill="#FDF7FA" stroke="#EBD7E2" stroke-width="1"><animate attributeName="width" values="0;428" dur="0.7s" begin="0.16s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.25 1 0.5 1"/></rect><rect x="96" y="318" width="4" height="70" fill="#E8A9C6"/>
+  <rect x="116" y="418" width="412" height="70" fill="#F4E7EF" stroke="#EBD7E2" stroke-width="1"><animate attributeName="width" values="0;412" dur="0.7s" begin="0.24s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.25 1 0.5 1"/></rect><rect x="116" y="418" width="4" height="70" fill="#E8A9C6"/>
+  <rect x="136" y="518" width="396" height="70" fill="#FDF7FA" stroke="#EBD7E2" stroke-width="1"><animate attributeName="width" values="0;396" dur="0.7s" begin="0.32s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.25 1 0.5 1"/></rect><rect x="136" y="518" width="4" height="70" fill="#FF6B35"/>
+  <rect x="156" y="618" width="380" height="70" fill="#F4E7EF" stroke="#EBD7E2" stroke-width="1"><animate attributeName="width" values="0;380" dur="0.7s" begin="0.40s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.25 1 0.5 1"/></rect><rect x="156" y="618" width="4" height="70" fill="#E8A9C6"/>
+  <text x="76" y="162" font-size="17" fill="#33152A">给桌面做一次轻整理<animate attributeName="opacity" values="0;1" dur="0.55s" begin="0.18s" fill="freeze"/></text>
+  <text x="96" y="262" font-size="17" fill="#33152A">先清空，再按用途分类<animate attributeName="opacity" values="0;1" dur="0.55s" begin="0.26s" fill="freeze"/></text>
+  <text x="116" y="362" font-size="17" fill="#33152A">常用物品留在手边<animate attributeName="opacity" values="0;1" dur="0.55s" begin="0.34s" fill="freeze"/></text>
+  <text x="136" y="462" font-size="17" fill="#33152A">不常用的，收进抽屉<animate attributeName="opacity" values="0;1" dur="0.55s" begin="0.42s" fill="freeze"/></text>
+  <text x="156" y="562" font-size="17" fill="#FF6B35" font-weight="600">不用一次收拾到完美<animate attributeName="opacity" values="0;1" dur="0.55s" begin="0.50s" fill="freeze"/></text>
+  <text x="176" y="662" font-size="17" fill="#33152A">让空间慢慢回到顺手<animate attributeName="opacity" values="0;1" dur="0.55s" begin="0.58s" fill="freeze"/></text>
+  <line x1="56" y1="720" x2="624" y2="720" stroke="#EBD7E2" stroke-width="1"/>
+</svg>

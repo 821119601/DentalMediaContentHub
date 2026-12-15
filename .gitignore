@@ -1,0 +1,12 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+data/*.db
+data/*.db-*
+data/backups/
+
+# 用户业务数据与生成产物（含企微二维码等隐私物料）
+data/equipment_images/
+data/svg_cards/

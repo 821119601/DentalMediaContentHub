@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 600" width="100%" preserveAspectRatio="xMidYMin meet" style="display:block;" font-family="Consolas,Menlo,'Courier New',monospace">
+  <rect x="0" y="0" width="680" height="600" fill="#F8FAF9"/>
+  <rect x="-60" y="70" width="800" height="150" fill="#EAF1ED" transform="rotate(-8 340 145)"><animate attributeName="opacity" values="0;1" dur="0.6s" begin="0s" fill="freeze"/></rect>
+  <rect x="-60" y="410" width="800" height="90" fill="#D7E3DC" transform="rotate(-8 340 455)"/>
+  <rect x="40" y="52" width="116" height="5" fill="#5B8C00"><animate attributeName="width" values="0;116" dur="0.7s" begin="0s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.25 1 0.5 1"/></rect>
+  <text x="56" y="132" font-size="17" fill="#1B2B24" transform="rotate(-2 56 132)">给桌面做一次轻整理<animateTransform attributeName="transform" type="translate" values="0 18;0 0" dur="0.55s" begin="0.16s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.25 1 0.5 1"/></text>
+  <text x="106" y="210" font-size="17" fill="#1B2B24" transform="rotate(-2 106 210)">先清空，再按用途分类<animateTransform attributeName="transform" type="translate" values="0 18;0 0" dur="0.55s" begin="0.25s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.25 1 0.5 1"/></text>
+  <text x="156" y="288" font-size="17" fill="#1B2B24" transform="rotate(-2 156 288)">常用物品留在手边<animateTransform attributeName="transform" type="translate" values="0 18;0 0" dur="0.55s" begin="0.34s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.25 1 0.5 1"/></text>
+  <text x="206" y="366" font-size="17" fill="#1B2B24" transform="rotate(-2 206 366)">不常用的，收进抽屉<animateTransform attributeName="transform" type="translate" values="0 18;0 0" dur="0.55s" begin="0.43s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.25 1 0.5 1"/></text>
+  <text x="256" y="444" font-size="17" fill="#5B8C00" transform="rotate(-2 256 444)" font-weight="600">不用一次收拾到完美<animateTransform attributeName="transform" type="translate" values="0 18;0 0" dur="0.55s" begin="0.52s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.25 1 0.5 1"/></text>
+  <text x="306" y="522" font-size="17" fill="#1B2B24" transform="rotate(-2 306 522)">让空间慢慢回到顺手<animateTransform attributeName="transform" type="translate" values="0 18;0 0" dur="0.55s" begin="0.61s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.25 1 0.5 1"/></text>
+</svg>

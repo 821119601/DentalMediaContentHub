@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 500" width="100%" preserveAspectRatio="xMidYMin meet" style="display:block;" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif">
+  <rect x="0" y="0" width="680" height="500" fill="#F6F3EA"/>
+
+  <line x1="48" y1="62" x2="632" y2="62" stroke="#1C1A17" stroke-width="2"/>
+  <text x="340" y="126.66666666666667" font-size="44" fill="#1C1A17" font-family="Georgia, Songti SC, SimSun, serif" font-weight="700" text-anchor="middle">十分钟整理术<animate attributeName="opacity" values="0;1" dur="0.55s" begin="0s" fill="freeze"/></text>
+  <line x1="48" y1="146" x2="632" y2="146" stroke="#1C1A17" stroke-width="4"/>
+  <line x1="48" y1="154" x2="632" y2="154" stroke="#1C1A17" stroke-width="1"/>
+  <g><line x1="243" y1="176" x2="243" y2="424" stroke="#CFC7B2" stroke-width="1"/><line x1="437" y1="176" x2="437" y2="424" stroke="#CFC7B2" stroke-width="1"/></g>
+  <text x="48" y="174" font-size="10" fill="#6F675A">WECHAT SVG / SAMPLE</text>
+  <text x="56" y="206" font-size="17" fill="#1C1A17">给桌面做一次轻整理<animate attributeName="opacity" values="0;1" dur="0.55s" begin="0.20s" fill="freeze"/></text>
+  <text x="56" y="242" font-size="17" fill="#1C1A17">先清空，再按用途分类<animate attributeName="opacity" values="0;1" dur="0.55s" begin="0.27s" fill="freeze"/></text>
+  <text x="56" y="278" font-size="17" fill="#1C1A17">常用物品留在手边<animate attributeName="opacity" values="0;1" dur="0.55s" begin="0.34s" fill="freeze"/></text>
+  <text x="56" y="314" font-size="17" fill="#1C1A17">不常用的，收进抽屉<animate attributeName="opacity" values="0;1" dur="0.55s" begin="0.41s" fill="freeze"/></text>
+  <text x="56" y="350" font-size="17" fill="#1D4E89" font-weight="600">不用一次收拾到完美<animate attributeName="opacity" values="0;1" dur="0.55s" begin="0.48s" fill="freeze"/></text>
+  <text x="56" y="386" font-size="17" fill="#1C1A17">让空间慢慢回到顺手<animate attributeName="opacity" values="0;1" dur="0.55s" begin="0.55s" fill="freeze"/></text>
+  <line x1="48" y1="440" x2="632" y2="440" stroke="#CFC7B2" stroke-width="1"><animate attributeName="width" values="0;584" dur="0.8s" begin="0s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.25 1 0.5 1"/></line>
+
+
+</svg>

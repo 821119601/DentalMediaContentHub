@@ -1,0 +1,48 @@
+{
+  "version": 1,
+  "note": "封面生图提示词模板库。styles 为适用文体（any=通用）；scaffold 为风格骨架，运行时与栏目母题、正文要点合成最终提示词。",
+  "templates": [
+    {
+      "id": "editorial_minimal_magazine",
+      "label": "极简商业杂志",
+      "styles": ["any"],
+      "scaffold": "Minimalist high-end business magazine editorial cover illustration, generous negative space, refined flat vector shapes with subtle paper-grain texture, muted ivory background with one restrained accent color.",
+      "constraints": "no text, no watermark, no logo, no messy clutter, 16:9 widescreen composition, clean professional aesthetic"
+    },
+    {
+      "id": "soft_3d_clay",
+      "label": "柔光 3D 黏土",
+      "styles": ["clinic_math", "any"],
+      "scaffold": "Soft 3D clay render illustration, rounded friendly shapes, cinematic soft studio lighting, gentle depth of field, pastel business palette with a single teal accent.",
+      "constraints": "no text, no watermark, no harsh shadows, no clutter, 16:9 widescreen composition, calm approachable mood"
+    },
+    {
+      "id": "flat_geometric_business",
+      "label": "扁平几何商业",
+      "styles": ["clinic_math", "industry_deep", "any"],
+      "scaffold": "Flat geometric business illustration, bold confident shapes and clean lines, subtle diagonal grid texture, deep navy and teal palette with one warm highlight.",
+      "constraints": "no text, no watermark, no gradients overload, no clutter, 16:9 widescreen composition, modern corporate look"
+    },
+    {
+      "id": "premium_studio_photo",
+      "label": "高级棚拍质感",
+      "styles": ["decision_pitfalls", "any"],
+      "scaffold": "Premium commercial photography style cover, single hero object on seamless ivory background, precise studio lighting, shallow depth of field, crisp reflections, editorial product aesthetic.",
+      "constraints": "no text, no watermark, no people faces, no clutter, 16:9 widescreen composition, premium minimal mood"
+    },
+    {
+      "id": "isometric_blueprint",
+      "label": "等距蓝图科技",
+      "styles": ["industry_deep", "policy_digest", "any"],
+      "scaffold": "Isometric technical illustration, thin precise line accents with blueprint hints, white background with teal and warm amber highlights, layered translucent panels suggesting structure beneath the surface.",
+      "constraints": "no text labels, no watermark, no clutter, 16:9 widescreen composition, analytical and precise mood"
+    },
+    {
+      "id": "warm_handdrawn_editorial",
+      "label": "暖调手绘杂志",
+      "styles": ["policy_digest", "any"],
+      "scaffold": "Warm editorial illustration with hand-drawn ink texture and paper grain, restrained warm palette of terracotta cream and deep green, layered flat shapes telling one clear story.",
+      "constraints": "no text, no watermark, no busy background, no clutter, 16:9 widescreen composition, trustworthy humanist mood"
+    }
+  ]
+}

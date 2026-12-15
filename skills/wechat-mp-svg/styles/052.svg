@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 760" width="100%" preserveAspectRatio="xMidYMin meet" style="display:block;" font-family="Consolas,Menlo,'Courier New',monospace">
+  <rect x="0" y="0" width="680" height="760" fill="#F8FAF9"/>
+  <rect x="0" y="0" width="680" height="6" fill="#FF6B35"><animate attributeName="width" values="0;680" dur="0.7s" begin="0s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.25 1 0.5 1"/></rect>
+  <text x="68" y="76" font-size="26" fill="#1B2B24">十分钟整理术<animate attributeName="opacity" values="0;1" dur="0.6s" begin="0s" fill="freeze"/></text>
+  <line x1="68" y1="88" x2="624" y2="88" stroke="#1B2B24" stroke-width="1"/>
+  <rect x="68" y="118" width="500" height="70" fill="#F8FAF9" stroke="#D7E3DC" stroke-width="1"><animate attributeName="opacity" values="0;1" dur="0.7s" begin="0.00s" fill="freeze"/></rect><rect x="68" y="118" width="4" height="70" fill="#9FC5AF"/>
+  <rect x="88" y="218" width="484" height="70" fill="#EAF1ED" stroke="#D7E3DC" stroke-width="1"><animate attributeName="opacity" values="0;1" dur="0.7s" begin="0.08s" fill="freeze"/></rect><rect x="88" y="218" width="4" height="70" fill="#9FC5AF"/>
+  <rect x="108" y="318" width="468" height="70" fill="#F8FAF9" stroke="#D7E3DC" stroke-width="1"><animate attributeName="opacity" values="0;1" dur="0.7s" begin="0.16s" fill="freeze"/></rect><rect x="108" y="318" width="4" height="70" fill="#9FC5AF"/>
+  <rect x="128" y="418" width="452" height="70" fill="#EAF1ED" stroke="#D7E3DC" stroke-width="1"><animate attributeName="opacity" values="0;1" dur="0.7s" begin="0.24s" fill="freeze"/></rect><rect x="128" y="418" width="4" height="70" fill="#9FC5AF"/>
+  <rect x="148" y="518" width="436" height="70" fill="#F8FAF9" stroke="#D7E3DC" stroke-width="1"><animate attributeName="opacity" values="0;1" dur="0.7s" begin="0.32s" fill="freeze"/></rect><rect x="148" y="518" width="4" height="70" fill="#FF6B35"/>
+  <rect x="168" y="618" width="420" height="70" fill="#EAF1ED" stroke="#D7E3DC" stroke-width="1"><animate attributeName="opacity" values="0;1" dur="0.7s" begin="0.40s" fill="freeze"/></rect><rect x="168" y="618" width="4" height="70" fill="#9FC5AF"/>
+  <text x="88" y="162" font-size="17" fill="#1B2B24">给桌面做一次轻整理<animateTransform attributeName="transform" type="translate" values="0 18;0 0" dur="0.55s" begin="0.18s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.25 1 0.5 1"/></text>
+  <text x="108" y="262" font-size="17" fill="#1B2B24">先清空，再按用途分类<animateTransform attributeName="transform" type="translate" values="0 18;0 0" dur="0.55s" begin="0.26s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.25 1 0.5 1"/></text>
+  <text x="128" y="362" font-size="17" fill="#1B2B24">常用物品留在手边<animateTransform attributeName="transform" type="translate" values="0 18;0 0" dur="0.55s" begin="0.34s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.25 1 0.5 1"/></text>
+  <text x="148" y="462" font-size="17" fill="#1B2B24">不常用的，收进抽屉<animateTransform attributeName="transform" type="translate" values="0 18;0 0" dur="0.55s" begin="0.42s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.25 1 0.5 1"/></text>
+  <text x="168" y="562" font-size="17" fill="#FF6B35" font-weight="600">不用一次收拾到完美<animateTransform attributeName="transform" type="translate" values="0 18;0 0" dur="0.55s" begin="0.50s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.25 1 0.5 1"/></text>
+  <text x="188" y="662" font-size="17" fill="#1B2B24">让空间慢慢回到顺手<animateTransform attributeName="transform" type="translate" values="0 18;0 0" dur="0.55s" begin="0.58s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.25 1 0.5 1"/></text>
+  <line x1="68" y1="720" x2="624" y2="720" stroke="#D7E3DC" stroke-width="1"/>
+</svg>

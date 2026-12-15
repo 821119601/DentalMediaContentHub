@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 460" width="100%" preserveAspectRatio="xMidYMin meet" style="display:block;" font-family="Georgia,'Songti SC','SimSun',serif">
+  <rect x="0" y="0" width="680" height="460" fill="#FFF8F0"/>
+  <circle cx="548" cy="124" r="62" fill="#2F6B4F"><animateTransform attributeName="transform" type="rotate" values="0 548 124;360 548 124" dur="1.4s" begin="0s" fill="freeze"/></circle>
+  <rect x="0" y="416" width="116" height="44" fill="#2EC4B6"><animate attributeName="width" values="0;116" dur="0.8s" begin="0.1s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.25 1 0.5 1"/></rect>
+  <rect x="486" y="194" width="124" height="6" fill="#2B2118"/>
+  <path d="M 470 436 L 560 350 L 650 436 Z" fill="#2EC4B6"><animateTransform attributeName="transform" type="rotate" values="0 340 230;360 340 230" dur="1.4s" begin="0.15s" fill="freeze"/></path>
+  <text x="48" y="72" font-size="11" fill="#8A7563" letter-spacing="2">BAUHAUS / FORM 025</text>
+  <text x="48" y="132" font-size="46" fill="#2B2118" font-weight="700">十分钟整理术<animateTransform attributeName="transform" type="translate" values="0 18;0 0" dur="0.55s" begin="0.05s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.25 1 0.5 1"/></text>
+  <rect x="48" y="146" width="120" height="4" fill="#2F6B4F"/>
+  <text x="48" y="196" font-size="17" fill="#2B2118">给桌面做一次轻整理<animateTransform attributeName="transform" type="translate" values="0 18;0 0" dur="0.55s" begin="0.20s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.25 1 0.5 1"/></text>
+  <text x="48" y="230" font-size="17" fill="#2B2118">先清空，再按用途分类<animateTransform attributeName="transform" type="translate" values="0 18;0 0" dur="0.55s" begin="0.27s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.25 1 0.5 1"/></text>
+  <text x="48" y="264" font-size="17" fill="#2B2118">常用物品留在手边<animateTransform attributeName="transform" type="translate" values="0 18;0 0" dur="0.55s" begin="0.34s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.25 1 0.5 1"/></text>
+  <text x="48" y="298" font-size="17" fill="#2B2118">不常用的，收进抽屉<animateTransform attributeName="transform" type="translate" values="0 18;0 0" dur="0.55s" begin="0.41s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.25 1 0.5 1"/></text>
+  <text x="48" y="332" font-size="17" fill="#2F6B4F" font-weight="600">不用一次收拾到完美<animateTransform attributeName="transform" type="translate" values="0 18;0 0" dur="0.55s" begin="0.48s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.25 1 0.5 1"/></text>
+  <text x="48" y="366" font-size="17" fill="#2B2118">让空间慢慢回到顺手<animateTransform attributeName="transform" type="translate" values="0 18;0 0" dur="0.55s" begin="0.55s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.25 1 0.5 1"/></text>
+
+
+</svg>
